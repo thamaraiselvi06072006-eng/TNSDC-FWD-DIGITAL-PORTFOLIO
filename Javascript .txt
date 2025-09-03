@@ -1,0 +1,21 @@
+// Tour Dates (could be fetched from backend in future)
+const tourDates = [
+  { city: "New York", date: "2025-10-15" },
+  { city: "Los Angeles", date: "2025-11-05" },
+  { city: "London", date: "2025-12-01" },
+];
+
+const tourList = document.getElementById("tourList");
+
+tourDates.forEach(tour => {
+  const item = document.createElement("li");
+  item.textContent = `${tour.city} - ${tour.date}`;
+  tourList.appendChild(item);
+});
+
+// Contact Form
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  alert("Thanks for reaching out! We'll get back to you soon.");
+  this.reset();
+});

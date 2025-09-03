@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Band</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>🔥 The Rocking Band 🔥</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#music">Music</a>
+      <a href="#tour">Tour</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About the Band</h2>
+    <p>We are a group of passionate musicians who love to rock the stage and bring people together with music.</p>
+  </section>
+
+  <section id="music">
+    <h2>Listen to Our Music</h2>
+    <iframe width="100%" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+      title="YouTube video" allowfullscreen></iframe>
+  </section>
+
+  <section id="tour">
+    <h2>Upcoming Tours</h2>
+    <ul id="tourList"></ul>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/200" alt="Band Image 1" />
+      <img src="https://via.placeholder.com/200" alt="Band Image 2" />
+      <img src="https://via.placeholder.com/200" alt="Band Image 3" />
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 The Rocking Band</p>
+    <div class="socials">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">Spotify</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
